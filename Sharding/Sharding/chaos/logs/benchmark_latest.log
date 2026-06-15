@@ -1,0 +1,12 @@
+Connecting to coordinator at localhost:6001...
+======================================================
+1. Single-key PUTs
+======================================================
+[*] Firing 10,000 independent single-key PUTs...
+    Time: 704.246 s
+    Throughput: 14.1996 puts/sec
+
+======================================================
+2. Multi-key 2PC transactions (2 shards)
+======================================================
+[*] Firing 1,000 multi-key 2PC transactions...
